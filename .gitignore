@@ -1,0 +1,22 @@
+# --- Python Virtual Environments ---
+myvenv/
+venv/
+ENV/
+env/
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- VS Code Settings ---
+.vscode/
+*.code-workspace
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- Data/Numpy (if you have large datasets) ---
+*.csv
+*.log
